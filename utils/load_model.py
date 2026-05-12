@@ -6,5 +6,5 @@ os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
 
 @st.cache_resource
 def get_model():
-   model = load_model("model/model_terbaik30_rl0.0001.keras")
+   model = load_model("model/model_terbaik30_rl0.0001.h5")
    return model
