@@ -12,6 +12,15 @@ st.set_page_config(
 with open("assets/style.css") as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
+st.markdown(
+    """
+    <a href="./" target="_self" class="logo-link">
+        <div class="logo-text">MeatAI</div>
+    </a>
+    """,
+    unsafe_allow_html=True
+)
+
 image = st.session_state.get("result_image")
 label = st.session_state.get("result_label")
 confidence = st.session_state.get("result_confidence")
