@@ -50,9 +50,9 @@ with col1:
 with col2:
     st.markdown('<div class="hero-image-wrapper">', unsafe_allow_html=True)
     st.image(
-        "assets/image-heroo.webp",
-        use_container_width=True
-    )
+    "assets/image-heroo.webp",
+    width="stretch"
+)
     st.markdown('</div>', unsafe_allow_html=True)
 
 _, center_col, _ = st.columns([1, 2, 1])
