@@ -51,7 +51,7 @@ with col2:
     st.markdown('<div class="hero-image-wrapper">', unsafe_allow_html=True)
     st.image(
     "assets/image-heroo.webp",
-    use_container_width=True
+    width=500
 )
     st.markdown('</div>', unsafe_allow_html=True)
 
