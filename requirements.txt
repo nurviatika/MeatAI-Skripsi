@@ -1,7 +1,7 @@
-streamlit==1.46.0
-tensorflow==2.20.0
+streamlit==1.35.0
+tensorflow==2.15.0
 numpy==1.26.4
 pillow==10.3.0
-opencv-python-headless==4.13.0.92
-scikit-learn==1.6.1
-h5py==3.14.0
+opencv-python-headless==4.9.0.80
+scikit-learn==1.4.2
+h5py==3.10.0
